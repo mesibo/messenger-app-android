@@ -1,4 +1,15 @@
-# Mesibo Messenger for Android
+# Pulsara Android Testing Example (using Mesibo Messenger for Android as subject)
+
+This fork of `messenger-app-android` exists for the sole purpose of impressing
+[Pulsara](https://www.pulsara.com) to grant me an interview. Pulsara, if you've come to look at
+this repo, thank you! To see the tests created, compare the main and pulsara branches. Tests are
+located at 
+[(branch: pulsara) app/src/androidTest/java/org/mesibo/messenger](https://github.com/flafond/messenger-app-android/tree/pulsara/app/src/androidTest/java/org/mesibo/messenger)
+
+A short video (1:23) of several tests in action:
+[partialTestRun.mp4](./screenshots/partialTestRun.mp4)
+
+## Original README Below
 
 Mesibo Messenger is an open-source real-time messaging, voice & video calling, and conferencing application. This repository contains the source code for the **Mesibo Messenger App for Android**.
 
